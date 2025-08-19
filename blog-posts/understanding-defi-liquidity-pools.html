@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>How Firms Use DeFi Liquidity Pools to Maximize Profit</title>
+  <link rel="stylesheet" href="../css/styles.css">
+  <link rel="stylesheet" href="../css/blog-post.css">
+</head>
+<body>
+  <article class="blog-post">
+    <header class="blog-post-header">
+      <h4 class="blog-post-title">How Firms Use DeFi Liquidity Pools to Maximize Profit</h4>
+      <p class="blog-post-meta">Exploring how decentralized exchanges work, why slippage matters, and how trading firms are using algorithms to capture profits.</p>
+    </header>
+
+    <div class="blog-post-content">
+      <h2>DeFi vs. Wall Street</h2>
+      <p>Most of global finance today is dominated by Wall Street and large financial institutions, operating under the oversight of governments and central banks. While this centralized system provides stability, it also concentrates power into the hands of a few.</p>
+      <p><strong>Decentralized Finance (DeFi)</strong> offers an alternative. Built on blockchain and powered by smart contracts, DeFi allows peer-to-peer trading, lending, and investing without banks or brokers.</p>
+      <ul>
+        <li>You interact <strong>directly</strong> with financial markets.</li>
+        <li>You retain <strong>full ownership</strong> of your assets.</li>
+        <li>You gain <strong>global access</strong> without restrictions.</li>
+      </ul>
+      <p>By removing centralized control, DeFi challenges Wall Street’s dominance and shifts power toward everyday investors.</p>
+
+      <h2>Liquidity Pools: The Engine of DeFi</h2>
+      <p>Instead of relying on buyers and sellers in an order book, DeFi uses <strong>liquidity pools</strong>. A liquidity pool is a pot of two tokens (for example, ETH and USDC) locked in a smart contract.</p>
+      <p>Anyone can:</p>
+      <ul>
+        <li>Add assets to the pool (becoming a <em>Liquidity Provider</em>)</li>
+        <li>Trade against the pool (as a <em>Liquidity Taker</em>)</li>
+      </ul>
+      <p>The price isn’t negotiated—it’s set automatically by a formula called the <strong>constant product rule</strong>. This means the more you trade, the more the price moves against you.</p>
+
+      <h3>How It Looks</h3>
+      <pre>
+      [ Trader ]                       [ Liquidity Providers ]
+          │                                   │
+          ▼                                   ▼
+ ┌───────────────────┐            ┌────────────────────────┐
+ │ Decentralized     │            │ Provide Tokens         │
+ │ Exchange (DEX)    │◄───────────┤ To the Pool (ETH+USDC) │
+ │ (e.g., Uniswap)   │            └────────────────────────┘
+ └─────┬───────┬─────┘
+       │       │
+       ▼       ▼
+ Buy Tokens   Sell Tokens
+
+     ▼
+ ┌────────────────────────┐
+ │ Constant Product Rule  │
+ │   (keeps x × y = k)    │
+ └────────────────────────┘
+      </pre>
+
+      <h2>The Hidden Cost: Slippage</h2>
+      <p>The more you trade in a pool, the worse the price you get. This is called <strong>slippage</strong>.</p>
+      <ul>
+        <li>Small trades barely move the price.</li>
+        <li>Large trades move it significantly, costing more.</li>
+      </ul>
+      <p>Professional firms carefully calculate this cost to make sure every trade is profitable.</p>
+
+      <h2>How Firms Maximize Profit</h2>
+      <p>Firms use algorithms to decide:</p>
+      <ul>
+        <li><strong>Which pool</strong> to use → bigger pools mean lower costs.</li>
+        <li><strong>When to trade</strong> → spreads between centralized exchanges (CEX) and DEXs disappear quickly.</li>
+        <li><strong>How much to trade</strong> → too big, and slippage eats profit; too small, and the opportunity vanishes.</li>
+      </ul>
+      <p>They constantly monitor both CEX prices (like Binance) and DEX prices (like Uniswap). If ETH is cheaper on one, they buy there and sell on the other. Done at scale, this creates consistent arbitrage profits.</p>
+
+      <h2>Why This Matters</h2>
+      <p>For individuals, this explains why DeFi prices often <em>lag</em> behind centralized ones: professional bots are arbitraging the difference.</p>
+      <p>For developers, it shows how smart contracts and math drive trading behavior.</p>
+      <p>For finance students, it’s a glimpse into the future of markets—where math replaces middlemen.</p>
+
+      <h2>Closing Thoughts</h2>
+      <p>DeFi isn’t just hype. It’s a new financial system where profits are made by those who understand the mechanics of liquidity pools, slippage, and arbitrage.</p>
+      <p>Behind every profitable trade, there’s not luck—it’s strategy, powered by math.</p>
+
+      <h3>Further Reading</h3>
+      <p>For readers who want to explore the full technical details, check out the research paper that inspired this post:</p>
+      <p><em>“Decentralised Finance and Automated Market Making: Execution and Speculation” by Cartea, Drissi, and Monga (2025)</em></p>
+    </div>
+    <footer class="blog-signature">
+    <p>— Rishit Jain</p> 
+    </footer>
+  </article>
+</body>
+</html>
