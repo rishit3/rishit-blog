@@ -8,33 +8,34 @@
   <link rel="stylesheet" href="../css/blog-post.css">
 </head>
 <body>
+    <nav class="nav">
+        <div class="nav-container">
+            <div class="logo">Rishit Jain</div>
+            <ul class="nav-links">
+                <li><a href="../index.html" class="nav-link">Home</a></li>
+                <li><a href="../index.html#blog" class="nav-link">Blog</a></li>
+            </ul>
+            <div class="social-links">
+                <a href="https://x.com/rishitjain02" target="_blank" title="Twitter">𝕏</a>
+                <a href="http://www.linkedin.com/in/rishitjain02" target="_blank" title="LinkedIn">in</a>
+            </div>
+        </div>
+    </nav>
   <article class="blog-post">
     <header class="blog-post-header">
       <h4 class="blog-post-title">How Firms Use DeFi Liquidity Pools to Maximize Profit</h4>
-      <p class="blog-post-meta">Exploring how decentralized exchanges work, why slippage matters, and how trading firms are using algorithms to capture profits.</p>
+      <p class="blog-post-meta">Why decentralized exchanges matter, how liquidity pools really work, and how trading firms capture profits in this new financial system.</p>
     </header>
 
     <div class="blog-post-content">
-      <h2>DeFi vs. Wall Street</h2>
-      <p>Most of global finance today is dominated by Wall Street and large financial institutions, operating under the oversight of governments and central banks. While this centralized system provides stability, it also concentrates power into the hands of a few.</p>
-      <p><strong>Decentralized Finance (DeFi)</strong> offers an alternative. Built on blockchain and powered by smart contracts, DeFi allows peer-to-peer trading, lending, and investing without banks or brokers.</p>
-      <ul>
-        <li>You interact <strong>directly</strong> with financial markets.</li>
-        <li>You retain <strong>full ownership</strong> of your assets.</li>
-        <li>You gain <strong>global access</strong> without restrictions.</li>
-      </ul>
-      <p>By removing centralized control, DeFi challenges Wall Street’s dominance and shifts power toward everyday investors.</p>
+      <h2>From Wall Street to DeFi</h2>
+      <p>Most of finance today is dominated by Wall Street and large financial institutions, overseen by central banks and governments. This system provides stability, but it also concentrates power in the hands of a few. Decentralized Finance, or DeFi, flips that model. Built on blockchain and powered by smart contracts, DeFi allows people to trade, lend, and invest directly without relying on banks or brokers.</p>
+      <p>The result is a financial ecosystem where investors keep full ownership of their assets, gain global access without barriers, and interact directly with markets. DeFi does not just replicate Wall Street, it challenges it by redistributing power to everyday users.</p>
 
-      <h2>Liquidity Pools: The Engine of DeFi</h2>
-      <p>Instead of relying on buyers and sellers in an order book, DeFi uses <strong>liquidity pools</strong>. A liquidity pool is a pot of two tokens (for example, ETH and USDC) locked in a smart contract.</p>
-      <p>Anyone can:</p>
-      <ul>
-        <li>Add assets to the pool (becoming a <em>Liquidity Provider</em>)</li>
-        <li>Trade against the pool (as a <em>Liquidity Taker</em>)</li>
-      </ul>
-      <p>The price isn’t negotiated—it’s set automatically by a formula called the <strong>constant product rule</strong>. This means the more you trade, the more the price moves against you.</p>
+      <h2>The Engine: Liquidity Pools</h2>
+      <p>At the heart of DeFi are liquidity pools. Instead of buyers and sellers posting orders in a book, these pools lock two tokens, such as ETH and USDC, inside a smart contract. Anyone can add tokens to the pool, becoming a liquidity provider, or trade against it as a liquidity taker. Prices are not negotiated but set automatically by a rule called the constant product formula, which ensures that as one token is bought, the other becomes scarcer and more expensive.</p>
+      <p>This design makes trading simple, but it introduces a hidden cost. The more you trade at once, the worse the price you receive, a phenomenon known as slippage.</p>
 
-      <h3>How It Looks</h3>
       <pre>
       [ Trader ]                       [ Liquidity Providers ]
           │                                   │
@@ -48,45 +49,31 @@
        ▼       ▼
  Buy Tokens   Sell Tokens
 
-     ▼
+           ▼
  ┌────────────────────────┐
  │ Constant Product Rule  │
  │   (keeps x × y = k)    │
  └────────────────────────┘
       </pre>
 
-      <h2>The Hidden Cost: Slippage</h2>
-      <p>The more you trade in a pool, the worse the price you get. This is called <strong>slippage</strong>.</p>
-      <ul>
-        <li>Small trades barely move the price.</li>
-        <li>Large trades move it significantly, costing more.</li>
-      </ul>
-      <p>Professional firms carefully calculate this cost to make sure every trade is profitable.</p>
+      <h2>Where Firms Find Profit</h2>
+      <p>Professional trading firms take advantage of these mechanics. They constantly compare prices on centralized exchanges like Binance with prices on decentralized exchanges such as Uniswap. If ETH is cheaper on one platform, they buy there and sell on the other. If the situation is reversed, they flip the trade. By doing this, they capture small differences in price before the markets realign.</p>
+      <p>The timing of these trades is crucial. Price gaps between exchanges disappear quickly, so firms act within seconds. They also pay close attention to the size of their trades. A trade that is too large moves the price against them, while one that is too small is not worth the effort. Choosing the right liquidity pool matters as well, since deeper pools allow for larger trades with less slippage. Put together, these decisions create a strategy that consistently turns small spreads into meaningful profits.</p>
 
-      <h2>How Firms Maximize Profit</h2>
-      <p>Firms use algorithms to decide:</p>
-      <ul>
-        <li><strong>Which pool</strong> to use → bigger pools mean lower costs.</li>
-        <li><strong>When to trade</strong> → spreads between centralized exchanges (CEX) and DEXs disappear quickly.</li>
-        <li><strong>How much to trade</strong> → too big, and slippage eats profit; too small, and the opportunity vanishes.</li>
-      </ul>
-      <p>They constantly monitor both CEX prices (like Binance) and DEX prices (like Uniswap). If ETH is cheaper on one, they buy there and sell on the other. Done at scale, this creates consistent arbitrage profits.</p>
-
-      <h2>Why This Matters</h2>
-      <p>For individuals, this explains why DeFi prices often <em>lag</em> behind centralized ones: professional bots are arbitraging the difference.</p>
-      <p>For developers, it shows how smart contracts and math drive trading behavior.</p>
-      <p>For finance students, it’s a glimpse into the future of markets—where math replaces middlemen.</p>
-
-      <h2>Closing Thoughts</h2>
-      <p>DeFi isn’t just hype. It’s a new financial system where profits are made by those who understand the mechanics of liquidity pools, slippage, and arbitrage.</p>
-      <p>Behind every profitable trade, there’s not luck—it’s strategy, powered by math.</p>
+      <h2>Why It Matters</h2>
+      <p>For everyday users, this explains why prices on decentralized exchanges sometimes lag behind centralized ones. Professional trading bots are already exploiting the gap, keeping markets in sync. For developers and researchers, it highlights how code and math shape trading behavior in DeFi. And for finance students, it offers a glimpse into how markets of the future may operate, not through Wall Street intermediaries but through algorithms running on open blockchains.</p>
+      <p>DeFi is more than a buzzword. It represents a financial system where understanding the mechanics of liquidity pools and slippage is just as important as understanding balance sheets in traditional finance. Behind every profitable trade lies not luck but careful strategy powered by algorithms.</p>
 
       <h3>Further Reading</h3>
-      <p>For readers who want to explore the full technical details, check out the research paper that inspired this post:</p>
-      <p><em>“Decentralised Finance and Automated Market Making: Execution and Speculation” by Cartea, Drissi, and Monga (2025)</em></p>
+<p>
+  Curious about the technical side? Read the research paper that inspired this blog: 
+  <a href="https://www.sciencedirect.com/science/article/pii/S0165188925001009" target="_blank" rel="noopener noreferrer">
+    “Decentralised Finance and Automated Market Making: Execution and Speculation” by Cartea, Drissi, and Monga (2025)
+  </a>.
+</p>
     </div>
     <footer class="blog-signature">
-    <p>— Rishit Jain</p> 
+      <p>— Rishit Jain</p>
     </footer>
   </article>
 </body>

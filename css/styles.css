@@ -488,3 +488,7 @@ body {
         padding: 0.25rem;
     }
 }
+
+.blog-post {
+    padding-top: 80px; /* adjust based on nav height */
+}

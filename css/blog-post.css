@@ -107,3 +107,19 @@
     color: var(--text-secondary);
     font-size: 1rem;
 }
+
+.back-home {
+    display: inline-block;
+    margin-bottom: 2rem;
+    color: var(--accent-primary);
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.back-home:hover {
+    text-decoration: underline;
+}
+
+.blog-post {
+    padding-top: 80px; /* adjust based on nav height */
+}
